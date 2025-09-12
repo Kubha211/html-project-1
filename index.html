@@ -3,62 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>GoMyCode</title>
+
+     <!-- Google Fonts: Roboto -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+   <!-- Link to External CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
-            <a href="#">resume</a>
-        </nav>
-    </header>
+     <!-- Navbar -->
+  <header class="header">
+    <nav class="navbar">
+      <ul class="nav-list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="
+    </nav>
+  </header>
 
-    <br>
-    <br>
-    <hr>
+   <!-- Hero Section -->
+  <section class="hero">
+    <h1 class="hero-title">👋 Hi, I’m Adebayo</h1>
+    <p class="hero-subtitle">Creative Web Developer | Problem Solver | Innovator</p>
+  </section>
 
-    <section>
-        <h2>About Section</h2>
-    </section>
+   <!-- About Section -->
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-text">
+      I’m passionate about technology and problem-solving. I love turning ideas into
+      functional, user-friendly web experiences. When I’m not coding, I enjoy reading,
+      learning, and exploring new innovations in tech.
+    </p>
+  </section>
 
-    <br>
-    <br>
-    <hr>
+ <!-- Work Section -->
+  <section id="work" class="work">
+    <h2 class="section-title">My Work</h2>
+    <div class="work-grid">
+      <div class="card">
+        <h3 class="card-title">🌐 Portfolio Website</h3>
+        <p class="card-text">A modern, responsive portfolio showcasing my projects.</p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">📱 Mobile App</h3>
+        <p class="card-text">A cross-platform productivity app with clean UI.</p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">💻 E-commerce Store</h3>
+        <p class="card-text">A full-stack shop with payment integration and cart system.</p>
+      </div>
+    </div>
+  </section>
 
-    <section>
-        <h2>Work Section</h2>
-    </section>
 
-    <br>
-    <br>
-    <hr>
-    <section>
-        <h2>Resume Section</h2>
-    </section>
+   <!-- Resume Section -->
+  <section id="resume" class="resume">
+    <h2 class="section-title">Resume</h2>
+    <p class="section-text">Here’s a quick overview of my professional journey:</p>
+    <ul class="resume-list">
+      <li><strong>2023 - Present:</strong> Front-End Developer at XYZ Company</li>
+      <li><strong>2021 - 2023:</strong> Freelance Web Designer & Developer</li>
+      <li><strong>2019 - 2021:</strong> Computer Science Student, ABC University</li>
+    </ul>
+  </section>
 
-    <br>
-    <br>
-    <hr>
+    <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" class="form-input">
+      <input type="email" placeholder="Your Email" class="form-input">
+      <textarea placeholder="Your Message" class="form-textarea"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+    
+   
+<br>
+<br>
+<br>
 
-    <section>
-        <h2>Contact Section</h2>
-
-        <form>
-        <label for="fname">First name:</label>
-        <input type="text" id="fname" name="fname"><br><br>
-        <label for="lname">Last name:</label>
-        <input type="text" id="lname" name="lname"><br><br>
-         <label for="email">Email:</label>
-        <input type="email" id="email" name="email"><br><br>
-        <input type="submit" value="Submit">
-</form>
-    </section>
-
-    <br>
-    <br>
-    <hr>
+   <hr>
 
     <footer>
   <p>Author: Adebayo Ibukun</p>
